@@ -52,3 +52,27 @@
 
 </body>
 </html>
+body {
+  background: linear-gradient(135deg, #dbeafe, #eef2ff);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+  transform: scale(1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.btn {
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1e40af;
+  transform: scale(1.05);
+}
